@@ -18,7 +18,6 @@
             --badge-bg: #ddf4ff;
             --badge-text: #0969da;
         }
-
         [data-theme="dark"] {
             --bg: #0d1117;
             --bg-secondary: #161b22;
@@ -32,9 +31,7 @@
             --badge-bg: #1f6feb33;
             --badge-text: #2f81f7;
         }
-
         * { margin: 0; padding: 0; box-sizing: border-box; }
-
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
             background: var(--bg);
@@ -43,8 +40,6 @@
             font-size: 14px;
             transition: background 0.2s, color 0.2s;
         }
-
-        /* Header */
         .header {
             background: var(--header-bg);
             border-bottom: 1px solid var(--border);
@@ -53,7 +48,6 @@
             top: 0;
             z-index: 100;
         }
-
         .header-inner {
             max-width: 1280px;
             margin: 0 auto;
@@ -63,7 +57,6 @@
             justify-content: space-between;
             gap: 20px;
         }
-
         .repo-path {
             display: flex;
             align-items: center;
@@ -72,12 +65,10 @@
             flex: 1;
             min-width: 0;
         }
-
         .repo-path a { color: var(--link); text-decoration: none; }
         .repo-path a:hover { text-decoration: underline; }
         .repo-path .separator { color: var(--text-muted); }
         .repo-path .current { color: var(--text); font-weight: 600; }
-
         .theme-btn {
             background: var(--bg);
             border: 1px solid var(--border);
@@ -93,15 +84,11 @@
             flex-shrink: 0;
         }
         .theme-btn:hover { background: var(--hover); }
-
-        /* Main */
         .main {
             max-width: 1280px;
             margin: 0 auto;
             padding: 24px 20px;
         }
-
-        /* Toolbar - search soft */
         .toolbar {
             display: flex;
             gap: 14px;
@@ -109,14 +96,12 @@
             flex-wrap: wrap;
             align-items: center;
         }
-
         .search-box {
             flex: 1;
             min-width: 200px;
             max-width: 320px;
             position: relative;
         }
-
         .search-box input {
             width: 100%;
             padding: 7px 12px 7px 32px;
@@ -128,18 +113,15 @@
             outline: none;
             transition: border-color 0.15s, background 0.15s;
         }
-
         .search-box input::placeholder {
             color: var(--text-muted);
             opacity: 0.75;
         }
-
         .search-box input:focus {
             background: var(--bg);
             border-color: var(--link);
             box-shadow: 0 0 0 2px rgba(9, 105, 218, 0.12);
         }
-
         .search-icon {
             position: absolute;
             left: 10px;
@@ -150,20 +132,17 @@
             opacity: 0.7;
             pointer-events: none;
         }
-
         .file-count-label {
             font-size: 12.5px;
             color: var(--text-muted);
             white-space: nowrap;
         }
-
         .file-box {
             border: 1px solid var(--border);
             border-radius: 6px;
             background: var(--bg);
             overflow: hidden;
         }
-
         .file-header {
             background: var(--bg-secondary);
             border-bottom: 1px solid var(--border);
@@ -175,28 +154,22 @@
             color: var(--text-muted);
         }
         .file-header strong { color: var(--text); }
-
         .file-table { width: 100%; border-collapse: collapse; }
-
         .file-table tr {
             border-bottom: 1px solid var(--border);
             transition: background 0.1s;
         }
         .file-table tr:last-child { border-bottom: none; }
         .file-table tr:hover { background: var(--hover); }
-
         .file-table td {
             padding: 12px 16px;
             vertical-align: middle;
         }
-
         .icon-col { width: 36px; padding-right: 0 !important; }
-        .name-col { width: 28%; }
-        .info-col { width: 32%; color: var(--text-muted); font-size: 13px; }
+        .name-col { width: 40%; }
+        .info-col { width: 35%; color: var(--text-muted); font-size: 13px; }
         .action-col { width: 25%; text-align: right; white-space: nowrap; }
-
         .file-icon { width: 16px; height: 16px; fill: var(--icon); }
-
         .file-name {
             color: var(--link);
             text-decoration: none;
@@ -204,7 +177,6 @@
             display: inline-block;
         }
         .file-name:hover { text-decoration: underline; }
-
         .badge {
             display: inline-block;
             padding: 2px 8px;
@@ -215,13 +187,11 @@
             color: var(--badge-text);
             margin-right: 6px;
         }
-
         .meta-line {
             margin-top: 4px;
             font-size: 12px;
             color: var(--text-muted);
         }
-
         .btn {
             background: transparent;
             border: 1px solid var(--border);
@@ -244,8 +214,6 @@
             border-color: var(--link);
         }
         .btn-primary:hover { opacity: 0.9; }
-
-        /* Pagination */
         .pagination {
             display: flex;
             justify-content: center;
@@ -254,7 +222,6 @@
             margin-top: 20px;
             flex-wrap: wrap;
         }
-
         .page-btn {
             background: var(--bg);
             border: 1px solid var(--border);
@@ -273,15 +240,12 @@
             color: white;
             border-color: var(--link);
         }
-
         .footer-note {
             margin-top: 16px;
             font-size: 12px;
             color: var(--text-muted);
             text-align: center;
         }
-
-        /* Modal */
         .modal-overlay {
             position: fixed;
             inset: 0;
@@ -293,7 +257,6 @@
             padding: 16px;
         }
         .modal-overlay.active { display: flex; }
-
         .modal {
             background: var(--bg);
             border: 1px solid var(--border);
@@ -305,7 +268,6 @@
             flex-direction: column;
             overflow: hidden;
         }
-
         .modal-header {
             padding: 14px 18px;
             border-bottom: 1px solid var(--border);
@@ -315,7 +277,6 @@
             background: var(--bg-secondary);
         }
         .modal-header h3 { font-size: 15px; font-weight: 600; }
-
         .modal-close {
             background: none;
             border: none;
@@ -324,13 +285,11 @@
             cursor: pointer;
             line-height: 1;
         }
-
         .modal-body {
             padding: 0;
             overflow: auto;
             flex: 1;
         }
-
         .detail-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
@@ -338,7 +297,6 @@
             padding: 18px;
             border-bottom: 1px solid var(--border);
         }
-
         .stat-card {
             background: var(--bg-secondary);
             border: 1px solid var(--border);
@@ -357,7 +315,6 @@
             font-weight: 600;
             color: var(--text);
         }
-
         .section-title {
             padding: 14px 18px 8px;
             font-size: 13px;
@@ -366,7 +323,6 @@
             text-transform: uppercase;
             letter-spacing: 0.4px;
         }
-
         .code-block {
             margin: 0;
             padding: 16px 18px;
@@ -381,34 +337,35 @@
             max-height: 380px;
             overflow: auto;
         }
-
         .loading-text {
             padding: 40px;
             text-align: center;
             color: var(--text-muted);
         }
-
         .category-list {
             padding: 0 18px 16px;
             display: flex;
             flex-wrap: wrap;
             gap: 6px;
         }
+        .empty-state {
+            padding: 48px 20px;
+            text-align: center;
+            color: var(--text-muted);
+        }
     </style>
 </head>
 <body>
-
     <div class="header">
         <div class="header-inner">
             <div class="repo-path">
                 <span style="color:var(--text-muted)">📁</span>
-                <a href="#">username</a>
+                <a href="#">ogaiyoz</a>
                 <span class="separator">/</span>
-                <a href="#">project-name</a>
+                <a href="#">ogaiyoz.github.io</a>
                 <span class="separator">/</span>
                 <span class="current">PUBLIC</span>
             </div>
-
             <button class="theme-btn" id="themeToggle" type="button">
                 <span id="theme-icon">🌙</span>
                 <span id="theme-text">Dark</span>
@@ -422,17 +379,19 @@
                 <span class="search-icon">⌕</span>
                 <input type="text" id="searchInput" placeholder="Cari file..." autocomplete="off">
             </div>
-            <div class="file-count-label" id="resultInfo">Memuat file...</div>
+            <div class="file-count-label" id="resultInfo">Memuat folder PUBLIC...</div>
         </div>
 
         <div class="file-box">
             <div class="file-header">
                 <div><strong>PUBLIC</strong> · HTML files only</div>
-                <span id="pageInfo">Halaman 1</span>
+                <span id="pageInfo">—</span>
             </div>
             <table class="file-table">
                 <tbody id="file-list">
-                    <tr><td colspan="4" style="padding:30px;text-align:center;color:var(--text-muted)">Sedang memuat...</td></tr>
+                    <tr>
+                        <td colspan="4" class="empty-state">Sedang membaca folder PUBLIC...</td>
+                    </tr>
                 </tbody>
             </table>
         </div>
@@ -440,11 +399,10 @@
         <div class="pagination" id="pagination"></div>
 
         <div class="footer-note">
-            Klik nama file = jalankan HTML &nbsp;|&nbsp; View Code / Selengkapnya = analisis + kode mentah
+            Klik nama file = jalankan HTML &nbsp;|&nbsp; Selengkapnya = analisis lengkap + kode mentah
         </div>
     </div>
 
-    <!-- Modal -->
     <div class="modal-overlay" id="detail-modal">
         <div class="modal">
             <div class="modal-header">
@@ -458,34 +416,16 @@
     </div>
 
     <script>
-        // ========== DAFTAR FILE ==========
-        const allFiles = [
-            { name: "index.html", message: "Initial commit", age: "2 days ago" },
-            { name: "about.html", message: "Update about page", age: "5 days ago" },
-            { name: "contact.html", message: "Add contact form", age: "1 week ago" },
-            { name: "produk.html", message: "New product listing", age: "2 weeks ago" },
-            { name: "galeri.html", message: "Gallery layout fix", age: "3 weeks ago" },
-            { name: "blog.html", message: "Blog section", age: "1 month ago" },
-            { name: "login.html", message: "Login page", age: "1 month ago" },
-            { name: "register.html", message: "Register form", age: "1 month ago" },
-            { name: "dashboard.html", message: "Admin dashboard", age: "5 weeks ago" },
-            { name: "profile.html", message: "User profile", age: "6 weeks ago" },
-            { name: "settings.html", message: "Settings page", age: "2 months ago" },
-            { name: "faq.html", message: "FAQ section", age: "2 months ago" },
-            { name: "terms.html", message: "Terms of service", age: "2 months ago" },
-            { name: "privacy.html", message: "Privacy policy", age: "2 months ago" },
-            { name: "404.html", message: "Not found page", age: "3 months ago" },
-            { name: "landing.html", message: "Landing page", age: "3 months ago" },
-            { name: "promo.html", message: "Promotion page", age: "3 months ago" },
-            { name: "testimoni.html", message: "Testimonials", age: "4 months ago" },
-            { name: "kontak-kami.html", message: "Contact us", age: "4 months ago" },
-            { name: "layanan.html", message: "Services page", age: "5 months ago" }
-        ];
+        // ========== KONFIGURASI ==========
+        const GITHUB_OWNER = "ogaiyoz";
+        const GITHUB_REPO  = "ogaiyoz.github.io";
+        const PUBLIC_PATH  = "PUBLIC";          // nama folder
+        const PER_PAGE     = 15;
         // ================================
 
-        const PER_PAGE = 15;
+        let allFiles = [];
+        let filteredFiles = [];
         let currentPage = 1;
-        let filteredFiles = [...allFiles];
         const fileData = {};
 
         // Theme
@@ -504,28 +444,58 @@
             }
             localStorage.setItem("theme", theme);
         }
-
-        const savedTheme = localStorage.getItem("theme") || "light";
-        applyTheme(savedTheme);
-
+        applyTheme(localStorage.getItem("theme") || "light");
         themeToggle.addEventListener("click", () => {
-            const current = document.documentElement.getAttribute("data-theme");
-            applyTheme(current === "light" ? "dark" : "light");
+            const cur = document.documentElement.getAttribute("data-theme");
+            applyTheme(cur === "light" ? "dark" : "light");
         });
 
-        // Icon
         const fileIcon = `<svg class="file-icon" viewBox="0 0 16 16"><path d="M2 1.75C2 .784 2.784 0 3.75 0h6.586c.464 0 .909.184 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v9.586A1.75 1.75 0 0 1 13.25 16h-9.5A1.75 1.75 0 0 1 2 14.25Zm1.75-.25a.25.25 0 0 0-.25.25v12.5c0 .138.112.25.25.25h9.5a.25.25 0 0 0 .25-.25V6h-2.75A1.75 1.75 0 0 1 9 4.25V1.5Zm6.75.5v2.25a.25.25 0 0 0 .25.25h2.25Z"></path></svg>`;
 
-        // Similarity search
-        function similarity(str1, str2) {
-            str1 = str1.toLowerCase();
-            str2 = str2.toLowerCase();
-            if (str1.includes(str2) || str2.includes(str1)) return 1;
-            let matches = 0;
-            for (let char of str2) {
-                if (str1.includes(char)) matches++;
+        // ===== BACA FOLDER PUBLIC LEWAT GITHUB API =====
+        async function loadPublicFolder() {
+            const tbody = document.getElementById("file-list");
+            try {
+                const url = `https://api.github.com/repos/\( {GITHUB_OWNER}/ \){GITHUB_REPO}/contents/${PUBLIC_PATH}`;
+                const res = await fetch(url);
+                if (!res.ok) throw new Error("Folder tidak ditemukan atau repo private");
+
+                const data = await res.json();
+                allFiles = data
+                    .filter(item => item.type === "file" && item.name.toLowerCase().endsWith(".html"))
+                    .map(item => ({
+                        name: item.name,
+                        path: item.path,
+                        size: item.size,
+                        message: "Dari folder PUBLIC",
+                        age: ""
+                    }));
+
+                filteredFiles = [...allFiles];
+                document.getElementById("resultInfo").textContent = `${allFiles.length} file HTML ditemukan`;
+                renderPage();
+            } catch (err) {
+                tbody.innerHTML = `
+                    <tr>
+                        <td colspan="4" class="empty-state">
+                            Gagal membaca folder PUBLIC.<br><br>
+                            Pastikan:<br>
+                            1. Folder <strong>PUBLIC</strong> ada di root repo<br>
+                            2. Repo bersifat public<br>
+                            3. Nama owner & repo sudah benar
+                        </td>
+                    </tr>`;
+                document.getElementById("resultInfo").textContent = "Gagal memuat";
             }
-            return matches / Math.max(str1.length, str2.length);
+        }
+
+        // Similarity search
+        function similarity(a, b) {
+            a = a.toLowerCase(); b = b.toLowerCase();
+            if (a.includes(b) || b.includes(a)) return 1;
+            let m = 0;
+            for (let c of b) if (a.includes(c)) m++;
+            return m / Math.max(a.length, b.length);
         }
 
         function filterFiles(keyword) {
@@ -542,129 +512,41 @@
             renderPage();
         }
 
-        function detectCategory(text) {
-            const lower = text.toLowerCase();
-            const categories = [];
-            if (/hack|exploit|payload|sql|xss|ddos|malware|phishing|cve|bypass/.test(lower)) categories.push("Hacking");
-            if (/bucin|cinta|sayang|rindu|pacar|gebetan|jadian|putus|galau/.test(lower)) categories.push("Bucin");
-            if (/jual|promo|diskon|harga|produk|marketing|iklan|affiliate|dropship/.test(lower)) categories.push("Pemasaran");
-            if (/bully|bullying|olok|hina|ancam|intimidasi/.test(lower)) categories.push("Bullying");
-            if (/pemerintah|kementerian|dinas|perda|peraturan|pejabat|instansi/.test(lower)) categories.push("Pemerintahan");
-            if (/artikel|berita|cerita|esai|puisi|blog|konten|tulisan/.test(lower)) categories.push("Teks / Konten");
-            if (categories.length === 0) categories.push("Umum");
-            return categories;
-        }
-
-        async function analyzeFile(filename) {
-            try {
-                const res = await fetch(`PUBLIC/${filename}`);
-                if (!res.ok) throw new Error("Gagal fetch");
-                const html = await res.text();
-                const parser = new DOMParser();
-                const doc = parser.parseFromString(html, "text/html");
-
-                const images = doc.querySelectorAll("img");
-                const headers = doc.querySelectorAll("header");
-                const footers = doc.querySelectorAll("footer");
-                const h1 = doc.querySelectorAll("h1").length;
-                const h2 = doc.querySelectorAll("h2").length;
-                const h3 = doc.querySelectorAll("h3").length;
-                const h4 = doc.querySelectorAll("h4").length;
-                const h5 = doc.querySelectorAll("h5").length;
-                const h6 = doc.querySelectorAll("h6").length;
-                const paragraphs = doc.querySelectorAll("p").length;
-                const links = doc.querySelectorAll("a").length;
-                const scripts = doc.querySelectorAll("script").length;
-
-                const bodyText = doc.body ? (doc.body.innerText || "") : "";
-                const charCount = bodyText.replace(/\s+/g, " ").trim().length;
-                const wordCount = bodyText.trim() ? bodyText.trim().split(/\s+/).length : 0;
-                const imageList = Array.from(images).map(img => img.src || img.getAttribute("src") || "(tanpa src)");
-                const categories = detectCategory(html + " " + bodyText);
-
-                return {
-                    success: true,
-                    raw: html,
-                    stats: {
-                        images: images.length,
-                        imageList,
-                        headers: headers.length,
-                        footers: footers.length,
-                        h1, h2, h3, h4, h5, h6,
-                        totalHeadings: h1+h2+h3+h4+h5+h6,
-                        paragraphs,
-                        links,
-                        scripts,
-                        charCount,
-                        wordCount,
-                        categories,
-                        sizeKB: (html.length / 1024).toFixed(1)
-                    }
-                };
-            } catch (err) {
-                return { success: false, error: err.message };
-            }
-        }
-
-        async function renderPage() {
+        function renderPage() {
             const tbody = document.getElementById("file-list");
             const start = (currentPage - 1) * PER_PAGE;
             const end = start + PER_PAGE;
             const pageFiles = filteredFiles.slice(start, end);
 
             tbody.innerHTML = "";
-            document.getElementById("resultInfo").textContent = 
+            document.getElementById("resultInfo").textContent =
                 `Menampilkan \( {filteredFiles.length === 0 ? 0 : start + 1}– \){Math.min(end, filteredFiles.length)} dari ${filteredFiles.length} file`;
-
-            document.getElementById("pageInfo").textContent = 
+            document.getElementById("pageInfo").textContent =
                 `Halaman ${currentPage} dari ${Math.max(1, Math.ceil(filteredFiles.length / PER_PAGE))}`;
 
             if (pageFiles.length === 0) {
-                tbody.innerHTML = `<tr><td colspan="4" style="padding:40px;text-align:center;color:var(--text-muted)">Tidak ada file yang cocok</td></tr>`;
+                tbody.innerHTML = `<tr><td colspan="4" class="empty-state">Tidak ada file HTML di folder PUBLIC</td></tr>`;
                 renderPagination();
                 return;
             }
 
-            for (const file of pageFiles) {
-                if (!fileData[file.name]) {
-                    fileData[file.name] = await analyzeFile(file.name);
-                }
-                const result = fileData[file.name];
+            pageFiles.forEach(file => {
                 const tr = document.createElement("tr");
-
-                if (!result.success) {
-                    tr.innerHTML = `
-                        <td class="icon-col">${fileIcon}</td>
-                        <td class="name-col">
-                            <a href="PUBLIC/\( {file.name}" class="file-name" target="_blank"> \){file.name}</a>
-                            <div class="meta-line" style="color:#cf222e">Gagal dianalisis</div>
-                        </td>
-                        <td class="info-col">${file.message}</td>
-                        <td class="action-col">
-                            <button class="btn" onclick="showDetail('${file.name}')">View Code</button>
-                        </td>
-                    `;
-                } else {
-                    const s = result.stats;
-                    const catBadges = s.categories.map(c => `<span class="badge">${c}</span>`).join("");
-                    tr.innerHTML = `
-                        <td class="icon-col">${fileIcon}</td>
-                        <td class="name-col">
-                            <a href="PUBLIC/\( {file.name}" class="file-name" target="_blank"> \){file.name}</a>
-                            <div class="meta-line">${catBadges}</div>
-                        </td>
-                        <td class="info-col">
-                            <div>🖼 ${s.images} foto · 📝 ${s.paragraphs} paragraf · ${s.charCount.toLocaleString()} karakter</div>
-                            <div class="meta-line">${file.message} · ${file.age}</div>
-                        </td>
-                        <td class="action-col">
-                            <button class="btn" onclick="showDetail('${file.name}')">View Code</button>
-                            <button class="btn btn-primary" onclick="showDetail('${file.name}')">Selengkapnya</button>
-                        </td>
-                    `;
-                }
+                tr.innerHTML = `
+                    <td class="icon-col">${fileIcon}</td>
+                    <td class="name-col">
+                        <a href="\( {PUBLIC_PATH}/ \){file.name}" class="file-name" target="_blank">${file.name}</a>
+                    </td>
+                    <td class="info-col">
+                        <div>${file.message}</div>
+                        <div class="meta-line">${(file.size / 1024).toFixed(1)} KB</div>
+                    </td>
+                    <td class="action-col">
+                        <button class="btn btn-primary" onclick="showDetail('${file.name}')">Selengkapnya</button>
+                    </td>
+                `;
                 tbody.appendChild(tr);
-            }
+            });
             renderPagination();
         }
 
@@ -672,7 +554,6 @@
             const totalPages = Math.ceil(filteredFiles.length / PER_PAGE) || 1;
             const pag = document.getElementById("pagination");
             pag.innerHTML = "";
-
             if (totalPages <= 1) return;
 
             const prev = document.createElement("button");
@@ -683,15 +564,6 @@
             pag.appendChild(prev);
 
             for (let i = 1; i <= totalPages; i++) {
-                if (totalPages > 7 && Math.abs(i - currentPage) > 2 && i !== 1 && i !== totalPages) {
-                    if (i === 2 || i === totalPages - 1) {
-                        const dots = document.createElement("span");
-                        dots.textContent = "...";
-                        dots.style.color = "var(--text-muted)";
-                        pag.appendChild(dots);
-                    }
-                    continue;
-                }
                 const btn = document.createElement("button");
                 btn.className = "page-btn" + (i === currentPage ? " active" : "");
                 btn.textContent = i;
@@ -707,17 +579,71 @@
             pag.appendChild(next);
         }
 
-        function showDetail(filename) {
-            const data = fileData[filename];
+        // Analisis hanya saat diklik
+        async function showDetail(filename) {
             const modal = document.getElementById("detail-modal");
             const body = document.getElementById("modal-body");
             const title = document.getElementById("modal-title");
-
             title.textContent = filename + " — Analisis Lengkap";
+            body.innerHTML = `<div class="loading-text">Sedang menganalisis file...</div>`;
+            modal.classList.add("active");
 
+            if (!fileData[filename]) {
+                try {
+                    const res = await fetch(`\( {PUBLIC_PATH}/ \){filename}`);
+                    if (!res.ok) throw new Error("Gagal memuat file");
+                    const html = await res.text();
+                    const parser = new DOMParser();
+                    const doc = parser.parseFromString(html, "text/html");
+
+                    const images = doc.querySelectorAll("img");
+                    const headers = doc.querySelectorAll("header");
+                    const footers = doc.querySelectorAll("footer");
+                    const h1 = doc.querySelectorAll("h1").length;
+                    const h2 = doc.querySelectorAll("h2").length;
+                    const h3 = doc.querySelectorAll("h3").length;
+                    const h4 = doc.querySelectorAll("h4").length;
+                    const h5 = doc.querySelectorAll("h5").length;
+                    const h6 = doc.querySelectorAll("h6").length;
+                    const paragraphs = doc.querySelectorAll("p").length;
+                    const links = doc.querySelectorAll("a").length;
+                    const scripts = doc.querySelectorAll("script").length;
+                    const bodyText = doc.body ? (doc.body.innerText || "") : "";
+                    const charCount = bodyText.replace(/\s+/g, " ").trim().length;
+                    const wordCount = bodyText.trim() ? bodyText.trim().split(/\s+/).length : 0;
+                    const imageList = Array.from(images).map(img => img.src || img.getAttribute("src") || "(tanpa src)");
+
+                    const lower = (html + " " + bodyText).toLowerCase();
+                    const categories = [];
+                    if (/hack|exploit|payload|sql|xss|ddos|malware|phishing|cve|bypass/.test(lower)) categories.push("Hacking");
+                    if (/bucin|cinta|sayang|rindu|pacar|gebetan|jadian|putus|galau/.test(lower)) categories.push("Bucin");
+                    if (/jual|promo|diskon|harga|produk|marketing|iklan|affiliate|dropship/.test(lower)) categories.push("Pemasaran");
+                    if (/bully|bullying|olok|hina|ancam|intimidasi/.test(lower)) categories.push("Bullying");
+                    if (/pemerintah|kementerian|dinas|perda|peraturan|pejabat|instansi/.test(lower)) categories.push("Pemerintahan");
+                    if (/artikel|berita|cerita|esai|puisi|blog|konten|tulisan/.test(lower)) categories.push("Teks / Konten");
+                    if (categories.length === 0) categories.push("Umum");
+
+                    fileData[filename] = {
+                        success: true,
+                        raw: html,
+                        stats: {
+                            images: images.length, imageList,
+                            headers: headers.length, footers: footers.length,
+                            h1, h2, h3, h4, h5, h6,
+                            totalHeadings: h1+h2+h3+h4+h5+h6,
+                            paragraphs, links, scripts,
+                            charCount, wordCount, categories,
+                            sizeKB: (html.length / 1024).toFixed(1)
+                        }
+                    };
+                } catch (e) {
+                    fileData[filename] = { success: false };
+                }
+            }
+
+            const data = fileData[filename];
             if (!data || !data.success) {
-                body.innerHTML = `<div class="loading-text">Gagal menganalisis file.<br>Pastikan file ada di folder PUBLIC dan dijalankan lewat Live Server.</div>`;
-                modal.classList.add("active");
+                body.innerHTML = `<div class="loading-text">Gagal menganalisis file ini.</div>`;
                 return;
             }
 
@@ -727,20 +653,16 @@
                     <div class="stat-card"><div class="label">Gambar / Foto</div><div class="value">${s.images}</div></div>
                     <div class="stat-card"><div class="label">Paragraf</div><div class="value">${s.paragraphs}</div></div>
                     <div class="stat-card"><div class="label">Total Heading</div><div class="value">${s.totalHeadings}</div></div>
-                    <div class="stat-card"><div class="label">Header Tag</div><div class="value">${s.headers}</div></div>
-                    <div class="stat-card"><div class="label">Footer Tag</div><div class="value">${s.footers}</div></div>
+                    <div class="stat-card"><div class="label">Header</div><div class="value">${s.headers}</div></div>
+                    <div class="stat-card"><div class="label">Footer</div><div class="value">${s.footers}</div></div>
                     <div class="stat-card"><div class="label">Link</div><div class="value">${s.links}</div></div>
                     <div class="stat-card"><div class="label">Karakter Teks</div><div class="value">${s.charCount.toLocaleString()}</div></div>
                     <div class="stat-card"><div class="label">Jumlah Kata</div><div class="value">${s.wordCount.toLocaleString()}</div></div>
-                    <div class="stat-card"><div class="label">Ukuran File</div><div class="value">${s.sizeKB} KB</div></div>
+                    <div class="stat-card"><div class="label">Ukuran</div><div class="value">${s.sizeKB} KB</div></div>
                     <div class="stat-card"><div class="label">Script</div><div class="value">${s.scripts}</div></div>
                 </div>
-
                 <div class="section-title">Kategori Konten</div>
-                <div class="category-list">
-                    \( {s.categories.map(c => `<span class="badge"> \){c}</span>`).join("")}
-                </div>
-
+                <div class="category-list">\( {s.categories.map(c => `<span class="badge"> \){c}</span>`).join("")}</div>
                 <div class="section-title">Rincian Heading</div>
                 <div class="detail-grid" style="padding-top:0">
                     <div class="stat-card"><div class="label">H1</div><div class="value">${s.h1}</div></div>
@@ -750,38 +672,29 @@
                     <div class="stat-card"><div class="label">H5</div><div class="value">${s.h5}</div></div>
                     <div class="stat-card"><div class="label">H6</div><div class="value">${s.h6}</div></div>
                 </div>
-
                 ${s.images > 0 ? `
-                    <div class="section-title">Daftar Sumber Gambar (${s.images})</div>
+                    <div class="section-title">Sumber Gambar (${s.images})</div>
                     <div style="padding:0 18px 16px;font-size:12px;color:var(--text-muted);max-height:120px;overflow:auto">
-                        \( {s.imageList.map((src, i) => `<div style="margin-bottom:4px"> \){i+1}. ${src}</div>`).join("")}
-                    </div>
-                ` : ""}
-
+                        \( {s.imageList.map((src,i) => `<div> \){i+1}. ${src}</div>`).join("")}
+                    </div>` : ""}
                 <div class="section-title">Kode HTML Mentah</div>
                 <pre class="code-block">${escapeHtml(data.raw)}</pre>
             `;
-            modal.classList.add("active");
         }
 
-        function escapeHtml(text) {
-            return text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+        function escapeHtml(t) {
+            return t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
         }
-
         function closeModal() {
             document.getElementById("detail-modal").classList.remove("active");
         }
-
         document.getElementById("detail-modal").addEventListener("click", e => {
-            if (e.target === document.getElementById("detail-modal")) closeModal();
+            if (e.target.id === "detail-modal") closeModal();
         });
+        document.getElementById("searchInput").addEventListener("input", e => filterFiles(e.target.value));
 
-        document.getElementById("searchInput").addEventListener("input", e => {
-            filterFiles(e.target.value);
-        });
-
-        // Mulai
-        renderPage();
+        // Mulai baca folder
+        loadPublicFolder();
     </script>
 </body>
 </html>
